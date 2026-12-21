@@ -1,3 +1,27 @@
+- id: C4RT
+  title: "C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind"
+  highlight: true
+  venue: arXiv, 2026
+  description: "Reconstructs **visible and hidden surfaces** from a single image or monocular video and **tracks 3D points** on those surfaces across video frames."
+  project_page: "https://c4rt-project.github.io/"
+  arxiv: "2612.29812"
+  image: c4rt.jpg
+  image_mouseover: c4rt_video.mp4
+  first_authors:
+    - tuanngo
+  authors:
+    - ahanshabanov
+    - adamharley
+    - jonathonluiten
+    - peterhedman
+    - youxie
+    - tuotuoli
+    - leiluo
+    - chuanggan
+    - evangeloskalogerakis
+    - bozhu
+    - numairkhan
+
 - id: VolFill
   title: "VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching"
   highlight: true
