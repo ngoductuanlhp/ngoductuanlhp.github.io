@@ -10,11 +10,15 @@ reviewing:
   - type: "Conference Reviewer"
     venues:
       - "CVPR '24/'25/'26"
-      - "ICCV '25"
+      - "CVPR '27 (ongoing)"
       - "ECCV '24/'26"
       - "NeurIPS '25"
-      - "ICLR '26"
+      - "ICLR '26/'27"
       - "AAAI '25/'26"
   - type: "Journal Reviewer"
     venues:
+      - "ACM TOMM"
       - "IEEE Transactions on Image Processing"
+  - type: "Outstanding Reviewer"
+    venues:
+      - "CVPR '25/'26"
