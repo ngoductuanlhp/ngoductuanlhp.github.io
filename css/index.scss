@@ -146,6 +146,13 @@ section.section {
 }
 
 .portrait {
+    aspect-ratio: 0.75;
+
+    img {
+        width: 115%;
+        left: -7.5%;
+        top: -7.5%;
+    }
     border-radius: 16px;
     overflow: hidden;
     box-shadow: 0 4px 20px var(--shadow);
