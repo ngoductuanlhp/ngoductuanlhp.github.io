@@ -27,12 +27,12 @@ layout: null
   <meta property="og:type" content="profile">
   <meta property="og:title" content="{{ site.name }}{% if site.tagline %} — {{ site.tagline }}{% endif %}">
   <meta property="og:description" content="{{ site.description | strip_html | truncate: 200 }}">
-  <meta property="og:image" content="{{ '/images/profile_img.jpg' | absolute_url }}">
+  <meta property="og:image" content="{{ '/images/profile_img.png' | absolute_url }}">
   <meta property="og:url" content="{{ site.url }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ site.name }}{% if site.tagline %} — {{ site.tagline }}{% endif %}">
   <meta name="twitter:description" content="{{ site.description | strip_html | truncate: 200 }}">
-  <meta name="twitter:image" content="{{ '/images/profile_img.jpg' | absolute_url }}">
+  <meta name="twitter:image" content="{{ '/images/profile_img.png' | absolute_url }}">
   {% if site.twitter_username %}<meta name="twitter:creator" content="@{{ site.twitter_username }}">{% endif %}
 
   {% if site.google_analytics %}
@@ -99,7 +99,7 @@ layout: null
 
         <div class="column is-3">
           <div class="portrait">
-            <img src="{{ '/images/profile_img.jpg' | relative_url }}" />
+            <img src="{{ '/images/profile_img.png' | relative_url }}" alt="Tuan Ngo" />
           </div>
         </div>
 
