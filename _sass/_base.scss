@@ -8,12 +8,12 @@ body {
     aspect-ratio: 1;
     overflow: hidden;
 
-    // Show a 362px square centered on the face and upper torso.
+    // Show a 240px square around the face and shoulders.
     img {
         position: absolute;
-        left: -93%;
-        top: -195%;
-        width: 300%;
+        left: -165.5%;
+        top: -300.83%;
+        width: 452.5%;
         max-width: none;
         height: auto;
     }
